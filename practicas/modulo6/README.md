@@ -1,5 +1,7 @@
 # Preparación de datos de ventas en Power BI
 
+También está disponible la [práctica de la Unidad 8 sobre limpieza de datos con lenguaje M](unidad8/README.md).
+
 Para esta práctica trabajé con `Ventas_export_legacy.xlsx`. La idea era dejar los datos listos para el análisis. Usé Power Query para limpiar el archivo y separar las ventas de los datos de los clientes.
 
 ## 1. Carga y tipos de datos
