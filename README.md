@@ -1,6 +1,6 @@
 # Data Analytics — Prácticas
 
-Repositorio con los scripts y entregables del curso Data Scientist (Coderhouse), resueltos para **Microsoft SQL Server 2025**.
+Repositorio con los scripts y entregables del curso Data Scientist (Coderhouse), con prácticas de **Microsoft SQL Server 2025** y **Power BI**.
 
 ## Proyecto RetailPro
 
@@ -14,10 +14,11 @@ Proyecto final del curso: dashboard de inteligencia de negocios sobre una cadena
 
 ## Prácticas de clase
 
-| Módulo | Script | Descripción |
+| Módulo | Entrega | Descripción |
 |---|---|---|
 | 2 — Unidad 1 | [`practicas/modulo2/modulo2_unidad1_diseno.sql`](practicas/modulo2/modulo2_unidad1_diseno.sql) | Diseño de las tablas `clientes` y `productos` (DDL). |
 | 3 | [`practicas/modulo3/ddl_dml_bodega.sql`](practicas/modulo3/ddl_dml_bodega.sql) | DDL y DML del inventario de BodegaTech: tabla `inventario` con 10 productos, ventas y baja lógica. |
+| 6 | [Preparación de datos de ventas en Power BI](practicas/modulo6/README.md) | Limpieza de datos en Power Query y separación de ventas y clientes, con capturas y archivo de Power BI. |
 
 ## Estructura del repositorio
 
@@ -33,8 +34,12 @@ Proyecto final del curso: dashboard de inteligencia de negocios sobre una cadena
 ├── practicas/
 │   ├── modulo2/
 │   │   └── modulo2_unidad1_diseno.sql
-│   └── modulo3/
-│       └── ddl_dml_bodega.sql
+│   ├── modulo3/
+│   │   └── ddl_dml_bodega.sql
+│   └── modulo6/
+│       ├── README.md
+│       ├── capturas/
+│       └── Modulo6_PB&TD.pbix
 └── README.md
 ```
 
