@@ -2,6 +2,8 @@
 
 Repositorio con los scripts y entregables del curso Data Scientist (Coderhouse), con prácticas de **Microsoft SQL Server 2025** y **Power BI**.
 
+**Módulo 6 · Unidad 8.** [Práctica 2: escribir tu propio script de limpieza en M](lenguaje-m-editor-avanzado/README.md). Incluye el [script de `ventas_raw`](lenguaje-m-editor-avanzado/script_limpieza.md) y las cuatro respuestas de la consigna.
+
 ## Proyecto RetailPro
 
 Proyecto final del curso: dashboard de inteligencia de negocios sobre una cadena de retail de tecnología. La base `Ventas_Tech_DB` es el back-end que se usa en los módulos 5 a 8.
@@ -19,11 +21,15 @@ Proyecto final del curso: dashboard de inteligencia de negocios sobre una cadena
 | 2 — Unidad 1 | [`practicas/modulo2/modulo2_unidad1_diseno.sql`](practicas/modulo2/modulo2_unidad1_diseno.sql) | Diseño de las tablas `clientes` y `productos` (DDL). |
 | 3 | [`practicas/modulo3/ddl_dml_bodega.sql`](practicas/modulo3/ddl_dml_bodega.sql) | DDL y DML del inventario de BodegaTech: tabla `inventario` con 10 productos, ventas y baja lógica. |
 | 6 | [Preparación de datos de ventas en Power BI](practicas/modulo6/README.md) | Limpieza de datos en Power Query y separación de ventas y clientes, con capturas y archivo de Power BI. |
+| 6, Unidad 8 | [Práctica 2 de lenguaje M](lenguaje-m-editor-avanzado/README.md) | Limpieza manual en el Editor avanzado sobre siete registros de `ventas_raw`. |
 
 ## Estructura del repositorio
 
 ```
 .
+├── lenguaje-m-editor-avanzado/
+│   ├── README.md
+│   └── script_limpieza.md
 ├── RetailPro/
 │   ├── modulo3/
 │   │   └── ventas_tech_db.sql

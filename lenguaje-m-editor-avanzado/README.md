@@ -1,6 +1,10 @@
-# Unidad 8 · Limpieza de datos con lenguaje M
+# Práctica 2 · Escribir tu propio script de limpieza en M
 
-En esta práctica trabajé con siete registros de venta. Limpié los espacios en los nombres de productos, unifiqué las categorías y filtré los dos registros de prueba. Al final quedaron **cinco ventas** con sus tipos de datos definidos.
+**Módulo 6 · Unidad 8**
+
+Cargué los siete registros de la consigna en la consulta `ventas_raw` y escribí los pasos de limpieza en el Editor avanzado de Power Query. Usé `Text.Trim` para limpiar los nombres de productos, `Text.Proper` para unificar las categorías y `Table.SelectRows` para excluir los registros de prueba. Al final, con `Table.TransformColumnTypes`, dejé el ID como entero, el precio como número, la fecha como fecha y los nombres y categorías como texto.
+
+El filtro excluye los IDs `3` y `6`. Quedan **cinco ventas**, con los IDs `1`, `2`, `4`, `5` y `7`.
 
 El código completo está en [script_limpieza.md](script_limpieza.md).
 
